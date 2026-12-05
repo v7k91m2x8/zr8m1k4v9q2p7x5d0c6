@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Page</title>
+</head>
+<body>
+
+<!--
+  TAG SEARCH CANON: synonyms and ignored words for the tag search.
+  Host this file on GitHub next to your other data files. Your loader (Category G) saves it to
+  IndexedDB and the tag search reads it from there.
+
+  "canon": each line says  "word as typed or written in a tag": "the one word it counts as"
+           Example:  "militant": "military",   makes those two words match each other.
+           Write both words in lowercase. The right-hand word should be a plain single word.
+  "stop":  words the search ignores (the, of, to ...).
+
+  To add one: put a new line ABOVE the "_end" line, ending with a comma. Keep the quotes.
+  After you change this file, change the refreshDate of Category G in your loader so every device
+  downloads it again. A mistake here (a missing quote or comma) is safe: the loader keeps the last good copy.
+-->
+<script>
+const tagcanon = {
+  "canon": {
+    "woman": "female",
+    "women": "female",
+    "womens": "female",
+    "girl": "female",
+    "heroine": "female",
+    "lady": "female",
+    "she": "female",
+
+    "man": "male",
+    "men": "male",
+    "mens": "male",
+    "boy": "male",
+
+    "revenge": "revenge",
+    "vengeance": "revenge",
+    "vengeful": "revenge",
+    "avenge": "revenge",
+    "avenging": "revenge",
+    "retribution": "revenge",
+    "vendetta": "revenge",
+    "payback": "revenge",
+
+    "rage": "anger",
+    "fury": "anger",
+    "wrath": "anger",
+    "angry": "anger",
+    "furious": "anger",
+    "enraged": "anger",
+
+    "fighter": "fight",
+    "fighters": "fight",
+    "fighting": "fight",
+    "warrior": "fight",
+    "warriors": "fight",
+    "combat": "fight",
+
+    "lovers": "love",
+    "lover": "love",
+    "romance": "love",
+    "romantic": "love",
+
+    "enemies": "enemy",
+    "rivals": "enemy",
+    "rival": "enemy",
+    "_end": "_end"
+  },
+  "stop": [
+    "a", "an", "the", "of", "to", "and", "for", "in",
+    "on", "with", "by", "at", "from", "as", "over", "vs",
+    "versus", "between", "after", "about", "into",
+    "_end"
+  ]
+};
+</script>
+</body>
+</html>
+  
